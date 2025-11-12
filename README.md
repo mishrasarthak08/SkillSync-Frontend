@@ -73,3 +73,6 @@ export default defineConfig([
 ```
 Deployed Link
 [eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1ZGIxZmRjOS1mMzZjLTRlYmMtYWU0ZC1iMzNhNWM5MDNhOWYiLCJlbWFpbCI6ImFyeWFwYW5kZXlAZ21haWwuY29tIiwiaWF0IjoxNzYyOTUxNjQ0LCJleHAiOjE3NjM1NTY0NDR9.sEclA1SH6LnzVYXQR3vAcRtd8mbYtVPW_HofOcAprYA](https://skill-sync-frontend-pied.vercel.app/)
+
+Backend Link
+https://github.com/mishrasarthak08/SkillSync-Backend
